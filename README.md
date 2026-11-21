@@ -44,8 +44,9 @@ deep. `[Radius]` is the scale `none xs sm md lg xl xxl`, in px. `[Metrics]` take
 and `FocusOffset`. Each `[Shape.<family>]` block overrides the preset for one family.
 
 Treatments: `sharp`, `rounded`, `chamfered`, `cut`, `capsule`. A family block takes
-`Shape`, `Radius`, `Chamfer`, `Cut` and the per-corner `TopLeft`, `TopRight`,
-`BottomRight`, `BottomLeft` (CSS order). Lengths outside 0..200 px are clamped and
+`Shape` (a treatment, or `asymmetric` for a different treatment per corner), `Radius`,
+`Chamfer`, `Cut` and the per-corner `TopLeft`, `TopRight`, `BottomRight`, `BottomLeft`
+(CSS order). Lengths outside 0..200 px are clamped and
 reported. Unknown keys are reported with the file they came from; one typo never rejects
 a design.
 
